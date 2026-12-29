@@ -191,3 +191,5 @@ mvn --fail-at-end -Preporting site
 ## Sources Overview
 
 See [Maven Sources Overview](https://maven.apache.org/scm.html) description.
+
+See [AGENTS.md](AGENTS.md) for manifest checks.
